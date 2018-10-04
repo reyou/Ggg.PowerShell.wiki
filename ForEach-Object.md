@@ -1,8 +1,9 @@
 https://docs.microsoft.com/en-us/powershell/module/microsoft.powershell.core/foreach-object?view=powershell-6  
 
+```
 $items = New-Object System.Collections.ArrayList
-$items.Add('E:\qqq.config')
-$items.Add('E:\www.config') 
+$items.Add('E:\webmd\apps\SolrIndexerJobScheduler\app\WebMD.Solr.Indexer.Scheduler.ConsoleApp.exe.config')
+$items.Add('E:\webmd\apps\SolrIndexerLHDCampaignJobProcWinSvc\app\WebMD.Solr.Indexer.JobProcessorWinSvc.exe.config') 
 
 while ($true) {
     Clear-Host
@@ -13,3 +14,4 @@ while ($true) {
     
     Start-Sleep -Seconds 3
 } 
+```
