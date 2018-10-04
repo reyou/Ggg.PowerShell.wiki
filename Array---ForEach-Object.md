@@ -1,5 +1,5 @@
-https://docs.microsoft.com/en-us/powershell/module/microsoft.powershell.core/foreach-object?view=powershell-6  
-https://ss64.com/ps/syntax-arrays.html
+* https://docs.microsoft.com/en-us/powershell/module/microsoft.powershell.core/foreach-object?view=powershell-6  
+* https://ss64.com/ps/syntax-arrays.html
 
 ```
 $items = New-Object System.Collections.ArrayList
