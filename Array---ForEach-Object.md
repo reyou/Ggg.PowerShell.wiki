@@ -3,8 +3,8 @@
 
 ```
 $items = New-Object System.Collections.ArrayList
-$items.Add('E:\webmd\apps\SolrIndexerJobScheduler\app\WebMD.Solr.Indexer.Scheduler.ConsoleApp.exe.config')
-$items.Add('E:\webmd\apps\SolrIndexerLHDCampaignJobProcWinSvc\app\WebMD.Solr.Indexer.JobProcessorWinSvc.exe.config') 
+$items.Add('E:\qqq.config')
+$items.Add('E:\www.config') 
 
 while ($true) {
     Clear-Host
