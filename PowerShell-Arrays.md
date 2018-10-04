@@ -1,7 +1,7 @@
 https://ss64.com/ps/syntax-arrays.html
 
 ```
-$countries = @()
-$countries.Add('India')
-$countries.Add('Montenegro') 
+$items = @()
+$items.Add('India')
+$items.Add('Montenegro') 
 ```
