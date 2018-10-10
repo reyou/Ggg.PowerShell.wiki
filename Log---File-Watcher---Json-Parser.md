@@ -1,8 +1,8 @@
 * https://docs.microsoft.com/en-us/powershell/module/microsoft.powershell.management/get-content?view=powershell-6
-
+### JSON Parser
 ```
 Clear-Host
-$logPath = "E:\qqq.log"
+$logPath = "E:\qqq.txt"
 
 $lastEventTime = Get-Date -Date "1970-01-01 00:00:00Z" 
 while($true) 
@@ -31,3 +31,25 @@ Write-Host ""
 Start-Sleep -Seconds 3
 }
 ```
+***
+### Text
+
+```
+Clear-Host
+$logPath = "E:\qqq.txt"
+# https://docs.microsoft.com/en-us/powershell/module/microsoft.powershell.management/get-content?view=powershell-6
+
+while($true) 
+{
+$contents = Get-Content -Path $logPath -Tail 5
+$contents | ForEach-Object { 
+Write-Host $contents 
+Write-Host ""
+Write-Host "=============================================="
+Write-Host ""
+}
+Start-Sleep -Seconds 5
+}
+```
+
+***
