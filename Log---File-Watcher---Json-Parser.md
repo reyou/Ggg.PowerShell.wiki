@@ -39,16 +39,11 @@ Clear-Host
 $logPath = "E:\qqq.txt"
 # https://docs.microsoft.com/en-us/powershell/module/microsoft.powershell.management/get-content?view=powershell-6
 
-while($true) 
-{
-$contents = Get-Content -Path $logPath -Tail 5
+$contents = Get-Content -Path $logPath -Tail 50
+
 $contents | ForEach-Object { 
-Write-Host $contents 
+Write-Host $_ 
 Write-Host ""
-Write-Host "=============================================="
-Write-Host ""
-}
-Start-Sleep -Seconds 5
 }
 ```
 
