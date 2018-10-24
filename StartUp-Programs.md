@@ -1,4 +1,5 @@
 ```
+# https://github.com/reyou/Ggg.PowerShell/wiki/StartUp-Programs
 # programs
 $gitKraken = "C:\Users\aozdemir\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Axosoft, LLC\GitKraken.lnk"
 $hipchat = "C:\ProgramData\Microsoft\Windows\Start Menu\Programs\HipChat\HipChat.lnk"
@@ -16,5 +17,6 @@ $items.Add($ssms)
 $items | ForEach-Object -Process {
     $fileInfo = get-item $_ 
     Start-Process $fileInfo -Verb runAs    
-}  
+}   
+
 ```
