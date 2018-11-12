@@ -4,4 +4,5 @@
 ```
 Get-CimInstance CIM_ComputerSystem
 ```
+![](https://i.imgur.com/m7sQ9jO.png)
 ***
