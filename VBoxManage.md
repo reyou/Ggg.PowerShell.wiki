@@ -11,6 +11,9 @@ $ .\VBoxManage.exe
 ```
 $ .\VBoxManage.exe list
 ```
+```
+$ .\VBoxManage.exe showvminfo "Windows 10 - Telligent"
+```
 ### Help
 ```
 Oracle VM VirtualBox Command Line Management Interface Version 5.2.20
