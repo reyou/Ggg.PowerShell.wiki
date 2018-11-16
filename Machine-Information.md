@@ -8,8 +8,6 @@ Get-CimInstance CIM_ComputerSystem
 ***
 ### Network information
 ```
-Get-WmiObject Win32_NetworkAdapterConfiguration | 
-   Where IPEnabled 
-   |  Select IPSubnet, DNSServerSearchOrder, IpAddress
+Get-WmiObject Win32_NetworkAdapterConfiguration | Where IPEnabled | Select IPSubnet, DNSServerSearchOrder, IpAddress
 ```
 ***
