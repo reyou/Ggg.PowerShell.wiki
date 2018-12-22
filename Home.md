@@ -1,3 +1,10 @@
+### windows - List all environment variables from command line? - Stack Overflow
+  * Url:	https://stackoverflow.com/questions/5327495/list-all-environment-variables-from-command-line
+
+```
+$ Get-ChildItem Env:
+```
+
 ### Chocolatey
 
 * Title:	Installation
