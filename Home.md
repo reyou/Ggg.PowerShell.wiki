@@ -1,3 +1,12 @@
+### PowerShell One-Liner: Creating and Modifying an Environment Variable
+* Url:	https://www.itprotoday.com/powershell/powershell-one-liner-creating-and-modifying-environment-variable
+
+````
+[Environment]::SetEnvironmentVariable("chrome", "C:\Program Files (x86)\Google\Chrome\Application\", "Machine")
+````
+
+***
+
 ### windows - List all environment variables from command line? - Stack Overflow
   * Url:	https://stackoverflow.com/questions/5327495/list-all-environment-variables-from-command-line
 
