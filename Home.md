@@ -1,3 +1,9 @@
+### Delete/Remove File and Folders
+
+```
+$ Remove-Item .\foldertodelete -Force -Recurse
+```
+
 ### Web Request
 ***
 * https://docs.microsoft.com/en-us/powershell/module/microsoft.powershell.utility/invoke-webrequest?view=powershell-6
