@@ -1,3 +1,8 @@
+### Example
+
+```
+$ Get-Service | Where-Object {$_.Name.Contains("Tracking")} | Format-List
+```
 
 ```
 $serviceName = "qqq www eee"
