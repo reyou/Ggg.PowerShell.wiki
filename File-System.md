@@ -1,3 +1,9 @@
+### Get-Content
+```
+$ Get-Content .\README.md
+```
+
+***
 * Title:	Copy-Item
   * Url:	https://docs.microsoft.com/en-us/powershell/module/microsoft.powershell.management/copy-item?view=powershell-6
 
