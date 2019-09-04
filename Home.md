@@ -1,13 +1,27 @@
-### Delete/Remove File and Folders
+### Copy-Item
+  * Url:	https://docs.microsoft.com/en-us/powershell/module/microsoft.powershell.management/copy-item?view=powershell-6
+```
+Copy-Item "C:\Logfiles\mar1604.log.txt" -Destination "C:\Presentation"
+```
+```
+Copy-Item "C:\Logfiles\*" -Destination "C:\Drawings" -Recurse
+```
 
+### Delete/Remove File and Folders
 ```
 $ Remove-Item .\foldertodelete -Force -Recurse
 ```
 
+### Get-Content
+```
+$ Get-Content .\README.md
+```
+
 ### Web Request
 * https://docs.microsoft.com/en-us/powershell/module/microsoft.powershell.utility/invoke-webrequest?view=powershell-6
-
-`Invoke-WebRequest 'http://www.contoso.com/login/'`
+```
+Invoke-WebRequest 'http://www.contoso.com/login/'
+```
 ***
 
 
