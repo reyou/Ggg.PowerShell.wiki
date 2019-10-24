@@ -29,7 +29,8 @@ Function Remove-NodeModules($rootFolder) {
         Write-Host "Processing Child: $($child.FullName)" -ForegroundColor "yellow"
         if ($child.PSIsContainer -eq $true) {
             if ($child.Name -eq "node_modules") {
-                Remove-Item $child -Force -Recurse
+                # Remove-Item $child -Force -Recurse
+                Get-ChildItem $child.FullName -Recurse | Remove-Item -Recurse -Force -Confirm:$false
                 return;
             }
             else {
