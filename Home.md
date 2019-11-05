@@ -1,3 +1,7 @@
+### Create a file in the current directory
+```
+$ New-Item -Path . -Name "testfile1.txt" -ItemType "file" -Value "This is a text string."
+```
 ### Powershell script to start Chrome
 ```
 $pathToChrome = 'C:\Program Files (x86)\Google\Chrome\Application\chrome.exe'
