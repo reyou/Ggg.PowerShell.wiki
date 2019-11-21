@@ -1,3 +1,14 @@
+### select the values of one property
+* https://stackoverflow.com/questions/5176815/select-the-values-of-one-property-on-all-objects-of-an-array-in-powershell
+
+```
+ls | select -Property Name
+```
+```
+$fileInfo = get-item "C:\temp\log.txt"
+Write-Output $fileInfo | select -Property Name, CreationTime, LastWriteTime, LastAccessTime | Format-List   
+```
+
 ### Create a file in the current directory
 ```
 $ New-Item -Path . -Name "testfile1.txt" -ItemType "file" -Value "This is a text string."
