@@ -1,6 +1,7 @@
-### Example
+### Get by name
 
 ```
+$ Get-Service | select -Property *
 $ Get-Service | Where-Object {$_.Name.Contains("Tracking")} | Format-List
 ```
 
