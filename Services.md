@@ -17,6 +17,7 @@ Start-Sleep -Seconds 3
 ### Running Services
 ```
 Get-Service | Where-Object {$_.Status -eq "Running" } | Sort-Object {$_Name}
+Get-Service | Where-Object -Property Status -EQ "Running"
 ```
 Export to file: 
 ```
