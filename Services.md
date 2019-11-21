@@ -20,10 +20,10 @@ Start-Sleep -Seconds 3
 Get-Service | Where-Object {$_.Status -eq "Running" } | Sort-Object {$_Name}
 Get-Service | Where-Object -Property Status -EQ "Running"
 ```
-Export to file: 
+### Export to file
 ```
 Get-Service | Where-Object {$_.Status -eq "Running" } | Sort-Object {$_Name} > "C:\temp\InitialRunningServices.txt"
 ```
-***
+
 
  
