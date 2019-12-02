@@ -1,3 +1,10 @@
+### Title:	Get-SqlInstance (sqlserver) | Microsoft Docs
+  * Url:	https://docs.microsoft.com/en-us/powershell/module/sqlserver/get-sqlinstance?view=sqlserver-ps
+```
+Get-SqlInstance -ServerInstance $env:computername | select *
+```
+
+### Command
 ***
 ```
 $SQLServer = "qqq"
