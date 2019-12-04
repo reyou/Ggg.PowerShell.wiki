@@ -1,3 +1,13 @@
+### Current Directory, PSCommandPath
+
+```
+function Get-ScriptDirectory {
+    Split-Path -parent $PSCommandPath
+}
+$currentDir = Get-ScriptDirectory
+Write-Output "Current Directory: $currentDir" 
+```
+
 ### Title:	How to search for a folder with Powershell - Stack Overflow
   * Url:	https://stackoverflow.com/questions/19091750/how-to-search-for-a-folder-with-powershell/19092542
 ```
