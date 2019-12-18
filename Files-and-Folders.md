@@ -1,3 +1,7 @@
+### Filter node_modules
+```
+Get-ChildItem -Recurse -Filter *test* | Where-Object { $_.FullName.Contains("node_modules") -ne $true }
+```
 ### Current Directory, PSCommandPath
 
 ```
