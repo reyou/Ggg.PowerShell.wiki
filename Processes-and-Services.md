@@ -1,6 +1,6 @@
 ### Get Top N Most Expensive Processes
 ```
-Get-Process | Sort-Object -Property WorkingSet -Descending | Select-Object -First 20 -Property Id, Name, WorkingSet, @{Name='WorkingSet-MB';Expression={($_.WorkingSet/1MB)}}, @{Name='WorkingSet-GB';Expression={($_.WorkingSet/1GB)}}, TotalProcessorTime | Format-Table
+Get-Process | Sort-Object -Property WorkingSet -Descending | Select-Object -First 20 -Property Id, Name, MainWindowTitle, WorkingSet, @{Name='WorkingSet-MB';Expression={($_.WorkingSet/1MB)}}, @{Name='WorkingSet-GB';Expression={($_.WorkingSet/1GB)}}, TotalProcessorTime | Format-Table
 ```
 ### Get by name
 
