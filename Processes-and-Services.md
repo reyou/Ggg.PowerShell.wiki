@@ -1,6 +1,6 @@
 ### Get Top N Most Expensive Processes
 ```
-Get-Process | Sort-Object -Property WorkingSet -Descending | Select-Object -First 20 -Property Id, Name, MainWindowTitle, WorkingSet, @{Name='WorkingSet-MB';Expression={($_.WorkingSet/1MB)}}, @{Name='WorkingSet-GB';Expression={($_.WorkingSet/1GB)}}, TotalProcessorTime | Format-Table
+Get-Process | Sort-Object -Property WorkingSet -Descending | Select-Object -First 20 -Property Id, Name, MainWindowTitle, WorkingSet, @{Name = 'WorkingSet (MB)'; Expression = { ($_.WorkingSet / 1MB) } }, @{Name = 'WorkingSet (GB)'; Expression = { ($_.WorkingSet / 1GB) } }, @{Name = 'Available Memory (GB)'; Expression = { (Get-WmiObject Win32_OperatingSystem | Select-Object -Property TotalVisibleMemorySize).TotalVisibleMemorySize / 1MB } }, @{Name = 'Free Memory (GB)'; Expression = { (Get-WmiObject Win32_OperatingSystem | Select-Object -Property FreePhysicalMemory).FreePhysicalMemory / 1MB } }, TotalProcessorTime | Format-Table
 ```
 ### Get by name
 
